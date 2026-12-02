@@ -1,3 +1,9 @@
+/**
+ * Problem: Electronic Canvas (ZeroJudge o077 / APCS)
+ * Description: Simulates N painting strokes on an H x W grid, adding value x to
+ *              all cells within Manhattan distance t from center (r, c).
+ * Technique: 2D Grid Simulation, Manhattan Distance, std::vector.
+ */
 #include<iostream>
 #include <cmath>
 #include <vector>
